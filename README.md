@@ -4,13 +4,11 @@ This project compares four classical NLP baseline models on the 20 Newsgroups da
 
 ## Files
 
-- `main.py` runs the baseline comparison
-- `requirements.txt` lists the required Python packages
-- `README.md` gives setup and run instructions
+- `main.py` runs the baseline comparison  
+- `requirements.txt` lists required Python packages  
+- `README.md` gives setup and run instructions  
 
 ## Setup
-
-Install dependencies with:
 
 ```bash
 pip install -r requirements.txt
@@ -18,15 +16,9 @@ pip install -r requirements.txt
 
 ## Run
 
-Run the project with:
-
 ```bash
 python main.py
 ```
-
-## Expected Output
-
-The script prints accuracy and macro F1 for each model, and shows the best model by accuracy and macro F1.
 
 ## One-line Reproducible Run
 
@@ -34,7 +26,7 @@ The script prints accuracy and macro F1 for each model, and shows the best model
 git clone https://github.com/MeganKaramagi/Baseline_Model_Comparison.git ; cd Baseline_Model_Comparison ; pip install -r requirements.txt ; python main.py
 ```
 
-## Alternative (Virtual Environment)
+## Alternative Virtual Environment Run
 
 ```bash
 git clone https://github.com/MeganKaramagi/Baseline_Model_Comparison.git
